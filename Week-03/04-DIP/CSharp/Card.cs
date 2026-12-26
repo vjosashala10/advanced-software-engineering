@@ -1,12 +1,13 @@
 namespace DipLab;
 
-public sealed class Card : IPaymentPort
+public sealed class Card : IPayment
 {
     public List<int> Charges { get; } = new();
 
     public bool Charge(int cents)
     {
         if (cents <= 0) return false;
+
         Charges.Add(cents);
         return true;
     }

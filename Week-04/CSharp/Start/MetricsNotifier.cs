@@ -8,7 +8,10 @@ public sealed class MetricsNotifier : INotifier
 
     public void Send(string to, string msg)
     {
-        // TODO 1. Numëro thirrjet dhe sukseset.
+        Calls++;
+
         next.Send(to, msg);
+
+        Successes++;
     }
 }

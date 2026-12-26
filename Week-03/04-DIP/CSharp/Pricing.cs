@@ -1,6 +1,6 @@
 namespace DipLab;
 
-public sealed class Pricing
+public sealed class Pricing : IPricing
 {
     private readonly Dictionary<string, Func<int, int>> plans = new();
 
